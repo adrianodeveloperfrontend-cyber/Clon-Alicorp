@@ -1,0 +1,641 @@
+@media screen and (max-width: 800px) {
+  .content-header {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    padding: 8px 0;
+  }
+
+  .a-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    width: 100%;
+  }
+
+  .a-nav a {
+    font-size: 13px;
+    letter-spacing: 0.3px;
+  }
+
+  .a-nav i {
+    font-size: 20px;
+  }
+
+  .logo {
+    height: 48px;
+  }
+
+  .content-carousel {
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .arrow {
+    top: 50%;
+    font-size: 20px;
+    padding: 6px 10px;
+  }
+
+  .slider-track {
+    height: auto;
+  }
+
+  .content-all {
+    flex-direction: column !important;
+    text-align: center;
+    gap: 15px;
+    padding: 10px;
+  }
+
+  .letters h1 {
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  .letters h3 {
+    font-size: 14px;
+    line-height: 1.3;
+    margin-top: 8px;
+  }
+
+  .letters input {
+    margin-top: 12px;
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .imagen-costado {
+    display: flex;
+    justify-content: center;
+  }
+
+  .edificio-img {
+    width: 85%;
+    max-width: 360px;
+    height: auto;
+  }
+
+  .container-bienvenida {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    padding: 15px 20px;
+  }
+
+  .lado-izq h1 {
+    font-size: 22px;
+    line-height: 1.2;
+  }
+
+  .text-decoration {
+    font-size: 25px;
+  }
+
+  .lado-izq input {
+    padding: 8px 18px;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+
+  .parrafo {
+    font-size: 14px;
+    line-height: 1.4;
+    padding: 0 5px;
+    margin-right: 100px;
+  }
+
+  .cuadros-negocios {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 0 20px;
+  }
+
+  .negocio-card {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .negocios-card {
+    height: 250px;
+  }
+
+  .negocio-overlay h1 {
+    font-size: 19px;
+  }
+
+  .negocio-overlay p {
+    font-size: 14px;
+  }
+
+  .text-sostenibilidad h2 {
+    font-size: 22px;
+  }
+
+  .text-sostenibilidad p {
+    font-size: 15px;
+  }
+
+  .imagen-sostenibilidad img {
+    max-width: 100%;
+  }
+
+  .doble-mitad {
+    flex-direction: column; /* Se vuelve una sola columna */
+    align-items: center; /* CENTRADO */
+    gap: 25px;
+  }
+
+  .mitad-card {
+    width: 100%;
+    max-width: 500px; /* Tamaño ideal centrado */
+    text-align: center;
+  }
+
+  .section-img {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 10px;
+  }
+
+  .mitad-card h3 {
+    font-size: 20px;
+  }
+
+  .mitad-card p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .slogan-todo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .slogan-edit {
+    width: 90%;
+    max-width: 320px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .icons-slogan {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .icons-slogan a i {
+    font-size: 26px;
+  }
+
+  .footer-all {
+    flex-direction: column; /* una columna, todo centrado */
+    align-items: center;
+    padding: 30px 20px;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .footer-content {
+    width: 100%;
+    max-width: 450px; /* tarjetas de ancho ideal */
+  }
+
+  .footer-content h4 {
+    font-size: 20px;
+  }
+
+  .links-footer a,
+  .links-footer p {
+    font-size: 15px;
+  }
+
+  /*nosotros*/
+
+  /* Contenedor principal */
+  .content-nosotros {
+    padding: 20px;
+    text-align: center;
+  }
+
+  /* Imagen empresa */
+  .imagen-nosotros-img {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .imagen-nosotros-img img.nosotros-empresa-img {
+    width: 90%;
+    max-width: 400px;
+    height: auto;
+  }
+
+  /* Sección somos-alicorp */
+  .somos-alicorp {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .card-and-text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .first-card,
+  .second-card {
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+  }
+
+  .first-card h2 {
+    font-size: 18px;
+  }
+
+  .first-card p,
+  .second-card p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* Botones de nosotros */
+  .botones-nosotros {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+  }
+
+  .botones-nosotros input {
+    width: 80%;
+    max-width: 250px;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  /* Presencia internacional */
+  .presencia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .presencia .left,
+  .presencia .right {
+    width: 100%;
+  }
+
+  .presencia .left p {
+    font-size: 14px;
+  }
+
+  .presencia .right .mapa-container {
+    display: flex;
+    justify-content: center;
+    width: 290%;
+    transform: translateX(-100px);
+  }
+
+  .presencia .right .mapa-container img.mapa {
+    width: 90%;
+    max-width: 400px;
+    height: auto;
+  }
+
+  .presencia .btn {
+    width: 80%;
+    max-width: 250px;
+    margin: 5px 0;
+  }
+
+  /* Valores */
+  .nuestros-valores-nosotros .card-nosotros {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .nosotros-imagen {
+    width: 300px;
+  }
+
+  .card-nosotros .card-nosotros-beetween {
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+  }
+
+  .card-nosotros .card-nosotros-beetween h4 {
+    font-size: 16px;
+  }
+
+  .card-nosotros .card-nosotros-beetween p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .full-slogaan {
+    width: 100vw; /* ancho completo de la pantalla */
+    height: 100vh; /* altura completa de la pantalla */
+    box-sizing: border-box;
+    transform: translateX(-20px);
+  }
+
+  /*SECCION OPERARIOS CLIENTES*/
+
+  .content-nosotros {
+    padding: 1rem;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  /* Imagen de empresa */
+  .imagen-nosotros-img img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 1rem;
+  }
+
+  /* Sección Proveedores y clientes */
+  .proveedores-clientes h1 {
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+
+  .bm2 h1 {
+    font-size: 1.3rem;
+    text-align: center;
+    margin-bottom: 0.8rem;
+  }
+
+  .centro-b2m {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  .card-b2m,
+  .card-b2m-2 {
+    width: 90%;
+    text-align: left;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+
+  .text-download,
+  .text-download-2 {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .text-download a i,
+  .text-download-2 a i {
+    font-size: 0.9rem;
+  }
+
+  .ebiz,
+  .ebiz-2 {
+    width: 100%;
+    padding: 0.7rem;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+  }
+
+  /* Acceso a clientes */
+  .acceso-clientes-content h1 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .clientes-medio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .señor-pan {
+    width: 90%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .text-clientes {
+    width: 90%;
+    text-align: center;
+  }
+
+  .text-clientes h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .text-clientes p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+
+  .insuma {
+    width: 100%;
+    padding: 0.7rem;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+  }
+
+  /* Slogan */
+  .slogan-todo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .slogan-edit {
+    width: 90%;
+    height: auto;
+  }
+
+  .icons-slogan {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .links-footer a,
+  .links-footer p {
+    display: block;
+    margin: 0.3rem 0;
+    font-size: 0.9rem;
+  }
+
+  .ebiz {
+    transform: translateX(-0px);
+  }
+  .ebiz-2 {
+    transform: translateX(-0px);
+  }
+  .insuma {
+    transform: translateX(-0px);
+  }
+
+  .slogan-todo-all {
+    width: 100vw; /* ancho completo */
+    height: 110vh; /* altura completa */
+    padding: 1rem;
+    justify-content: center; /* centra verticalmente */
+    overflow: hidden; /* evita scroll innecesario */
+    transform: translateX(-33px);
+  }
+
+  .slogan-edit {
+    width: 90%; /* imagen adaptable */
+  }
+
+  .icons-slogan {
+    gap: 1rem;
+  }
+
+  .icons-slogan a {
+    font-size: 1.3rem;
+  }
+
+  /*registro*/
+
+  .register-container {
+    padding: 1rem;
+  }
+
+  .register-card {
+    width: 100%;
+    height: 100vh; /* ocupa toda la pantalla */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1.5rem;
+    box-sizing: border-box;
+  }
+
+  .register-card h2 {
+    font-size: 1.5rem;
+  }
+
+  .register-card input {
+    font-size: 0.95rem;
+    padding: 0.6rem 0.8rem;
+  }
+
+  .register-card button {
+    font-size: 1rem;
+    padding: 0.7rem;
+  }
+
+  /*inventario*/
+
+  /* Contenedor general */
+  .inventario {
+    padding: 10px;
+  }
+
+  .inventario-content h1 {
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  /* Barra de tabs */
+  .section-inventario {
+    display: flex;
+    flex-direction: column; /* Tabs apiladas */
+    gap: 8px;
+    margin-bottom: 15px;
+  }
+
+  .section-inventario a {
+    padding: 10px;
+    font-size: 0.95rem;
+    border-radius: 8px;
+    text-align: center;
+    background-color: #f0f0f0;
+    color: #333;
+    transition: all 0.2s;
+  }
+
+  .section-inventario a.active {
+    background-color: #007bff;
+    color: #fff;
+  }
+
+  /* Contenido de la galería */
+  .contenido-seccion {
+    display: grid;
+    grid-template-columns: 1fr; /* Una columna */
+    gap: 12px;
+  }
+
+  /* Card de productos */
+  .card-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+
+  .card-item img {
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+
+  .card-item h4 {
+    font-size: 0.95rem;
+    text-align: center;
+    margin-bottom: 5px;
+  }
+
+  .card-item p {
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+
+  .card-item i {
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin: 0 5px;
+  }
+
+  .galeria,
+  .galeria-personal {
+    display: grid;
+    grid-template-columns: 1fr; /* Una columna */
+    gap: 10px;
+  }
+}

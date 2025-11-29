@@ -1,0 +1,155 @@
+.nosotros-empresa-img {
+  height: 500px;
+  width: 100%;
+}
+
+.somos-alicorp h2 {
+  color: red;
+  font-weight: bold;
+  font-size: 28px;
+}
+
+.imagen-nosotros-img {
+  display: flex;
+  justify-content: center;
+}
+
+.second-card p {
+  font-size: 18px;
+  text-align: justify;
+}
+
+.first-card {
+  padding: 20px;
+  background-color: white;
+  max-width: 600px;
+  border-radius: 12px;
+  text-align: center;
+  width: 90%;
+}
+
+.second-card {
+  width: 50%;
+}
+.second-card p {
+  color: gray;
+}
+
+.somos-alicorp h2 {
+  text-align: center;
+}
+
+.somos-alicorp {
+  background-color: rgb(235, 235, 235);
+}
+
+.card-and-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.botones-nosotros {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  gap: 45px;
+}
+
+.botones-nosotros input[type="button"] {
+  background-color: green;
+  font-size: 20px;
+  border-radius: 24px;
+}
+
+.presencia {
+  display: flex;
+  justify-content: space-between;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 100px;
+  gap: 150px;
+}
+
+.left {
+  max-width: 450px;
+}
+
+.btn {
+  display: block;
+  width: 260px;
+  padding: 14px 0;
+  margin: 14px 0;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn.rojo {
+  background: #ef3b34;
+  color: white;
+  border: none;
+}
+
+.btn.borde {
+  background: transparent;
+  border: 2px solid #ef3b34;
+  color: #ef3b34;
+}
+
+.mapa-container {
+  position: relative;
+  width: 600px;
+}
+
+.mapa {
+  width: 100%;
+}
+
+.punto {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #63a32f;
+}
+
+.nuestros-valores-nosotros h1 {
+  text-align: center;
+  font-weight: bold;
+  font-size: 35px;
+}
+.nuestros-valores-nosotros {
+  background-color: white;
+}
+
+.card-nosotros-beetween img {
+  border-radius: 24px;
+}
+
+.card-nosotros-beetween {
+  gap: 20px;
+}
+
+.card-nosotros {
+  display: flex;
+  justify-content: space-between;
+  justify-content: center;
+  gap: 100px;
+}
+
+.card-nosotros-beetween h4 {
+  color: green;
+  font-size: 25px;
+  font-weight: bolder;
+  text-align: center;
+}
+.card-nosotros-beetween p {
+  color: gray;
+  font-size: 19px;
+  text-align: center;
+}

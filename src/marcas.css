@@ -1,0 +1,31 @@
+.marcas {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.marcas h1 {
+  margin-bottom: 40px;
+}
+
+.marcas-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.marcas-slide marquee {
+  display: flex;
+  gap: 20px;
+}
+
+.marcas-productos {
+  width: auto;
+  max-width: 300px;
+  height: auto;
+  margin: 20px;
+  object-fit: contain;
+}

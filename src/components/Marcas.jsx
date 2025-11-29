@@ -1,0 +1,81 @@
+export function Marcas() {
+  return (
+    <div className="marcas">
+      <h1>🍃Nuestras Marcas</h1>
+      <div className="marcas-slide">
+        <marquee direction="left" scrollamount="25" behavior="scroll">
+          <img
+            className="marcas-productos"
+            src="https://www.alicorp.com.pe/images/marcas/marcas_friolsoya.webp"
+            alt="producto"
+          ></img>
+          <img
+            className="marcas-productos"
+            src="https://www.alicorp.com.pe/images/marcas/marcas_cil.webp"
+            alt="producto"
+          ></img>
+          <img
+            className="marcas-productos"
+            src="https://www.alicorp.com.pe/images/marcas/marcas_casino.webp"
+            alt="producto"
+          ></img>
+          <img
+            className="marcas-productos"
+            src="https://www.alicorp.com.pe/images/marcas/marcas_sapolio.webp"
+            alt="producto"
+          ></img>
+          <img
+            className="marcas-productos"
+            src="https://www.alicorp.com.pe/images/marcas/marcas_cocinero.webp"
+            alt="producto"
+          ></img>
+          <img
+            className="marcas-productos"
+            src="https://www.alicorp.com.pe/images/marcas/marcas_famosa.webp"
+            alt="producto"
+          ></img>
+          <img
+            className="marcas-productos"
+            src="https://terranorte.com/static/img/socios-comerciales/alicorp/amaras.jpg"
+            alt="producto"
+          ></img>
+          <img
+            className="marcas-productos"
+            src="https://terranorte.com/static/img/socios-comerciales/alicorp/alacena.jpg"
+            alt="producto"
+          ></img>
+          <img
+            className="marcas-productos"
+            src="https://terranorte.com/static/img/socios-comerciales/alicorp/primor.jpg"
+            alt="producto"
+          ></img>
+          <img
+            className="marcas-productos"
+            src="https://terranorte.com/static/img/socios-comerciales/alicorp/bolivar.jpg"
+            alt="producto"
+          ></img>
+          <img
+            className="marcas-productos"
+            src="https://terranorte.com/static/img/socios-comerciales/alicorp/don-vittorio.jpg"
+            alt="producto"
+          ></img>
+          <img
+            className="marcas-productos"
+            src="https://www.alicorp.com.pe/images/marcas/marcas_primavera.webp"
+            alt="producto"
+          ></img>
+          <img
+            className="marcas-productos"
+            src="https://www.alicorp.com.pe/images/marcas/marcas_sayon.webp"
+            alt="producto"
+          ></img>
+          <img
+            className="marcas-productos"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzNr0MkFUg1AfaLmLuPkEVDcfa1h2ogO4qgA&s"
+            alt="producto"
+          ></img>
+        </marquee>
+      </div>
+    </div>
+  );
+}

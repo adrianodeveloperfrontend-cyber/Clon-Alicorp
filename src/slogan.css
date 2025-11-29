@@ -1,0 +1,23 @@
+.slogan-edit {
+  width: 280px;
+  padding: 20px;
+  margin-left: 150px;
+}
+
+.slogan {
+  background-color: rgb(204, 2, 2);
+}
+
+.slogan-todo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.icons-slogan i {
+  margin: 30px;
+  font-size: 40px;
+  color: white;
+  width: 50%;
+  margin-right: 50px;
+}

@@ -1,0 +1,155 @@
+.edificio-img {
+  width: 900px;
+}
+
+.content {
+  background-color: #f7f8fa;
+  width: 100%;
+}
+.content-all {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 50px 100px;
+}
+
+.letters {
+  width: 400px;
+  align-items: center;
+  padding-left: 190px;
+}
+
+.letters h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.letters h3 {
+  font-size: 20px;
+}
+
+input[type="button"] {
+  margin-top: 30px;
+  background-color: #e30613;
+  color: white;
+  font-size: 20px;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+input[type="button"]:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+.content-carousel {
+  width: 100%;
+  background-color: #f7f8fa;
+}
+
+.carousel-item {
+  padding: 0;
+  margin: 0;
+}
+
+.slide {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 140px;
+  gap: 90px;
+}
+
+.slide-text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 520px;
+}
+
+.slide-text h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #242424;
+  margin: 0;
+}
+
+.slide-text h3 {
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #4a4a4a;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.btn-slide {
+  width: fit-content;
+  background-color: #e30613;
+  color: white;
+  font-size: 1.05rem;
+  font-weight: 600;
+  border: none;
+  padding: 14px 34px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-slide:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.slide-img {
+  width: 600px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.content-carousel {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.slider-track {
+  display: flex;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  transition: transform 0.6s ease-in-out;
+}
+
+.slider-track li {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(227, 6, 19, 0.8);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  padding: 10px 16px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.arrow.left {
+  left: 20px;
+}
+
+.arrow.right {
+  right: 20px;
+}
+
+.arrow:hover {
+  background-color: rgba(227, 6, 19, 1);
+}

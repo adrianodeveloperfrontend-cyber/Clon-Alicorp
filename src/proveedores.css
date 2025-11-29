@@ -1,0 +1,171 @@
+.proveedores-clientes h1 {
+  text-align: center;
+  margin: 35px;
+  color: red;
+}
+.proveedores-clientes {
+  background-color: white;
+}
+
+.bm2 h1 {
+  color: black;
+}
+
+.card-b2m {
+  background-color: rgba(0, 128, 0, 0.356);
+  width: 700px;
+  height: 400px;
+  padding: 20px;
+  border-radius: 24px;
+}
+.card-b2m h2 {
+  text-align: center;
+  font-size: 30px;
+  color: rgb(0, 114, 0);
+}
+.card-b2m-2 {
+  background-color: rgba(79, 117, 79, 0.342);
+  width: 700px;
+  height: 400px;
+  padding: 20px;
+  border-radius: 24px;
+}
+.card-b2m-2 h2 {
+  text-align: center;
+  font-size: 30px;
+  color: green;
+}
+
+.ebiz {
+  border-radius: 24px;
+  padding: 15px;
+  letter-spacing: 2px;
+  background-color: red;
+  color: white;
+  border: none;
+  width: 200px;
+  font-weight: bold;
+  transform: translateX(220px);
+}
+
+.ebiz-2 {
+  border-radius: 24px;
+  padding: 15px;
+  letter-spacing: 2px;
+  background-color: red;
+  color: white;
+  border: none;
+  width: 200px;
+  font-weight: bold;
+  transform: translateX(220px);
+}
+
+.text-download {
+  display: flex;
+  font-size: 20px;
+  flex-direction: column;
+  gap: 5px;
+}
+.text-download-2 {
+  display: flex;
+  font-size: 20px;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.centro-b2m {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  grid-template-areas:
+    "card1 card2"
+    "links1 links2";
+  gap: 40px 40px;
+  align-items: start;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.card-b2m {
+  grid-area: card1;
+
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.card-b2m-2 {
+  grid-area: card2;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.text-download {
+  grid-area: links1;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 10px;
+}
+
+.text-download-2 {
+  grid-area: links2;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 10px;
+}
+
+.señor-pan {
+  border-radius: 12px;
+  height: 250px;
+}
+
+.acceso-clientes-content {
+  padding: 20px;
+  background-color: rgb(238, 238, 233);
+}
+
+.acceso-clientes-content h1 {
+  text-align: center;
+}
+.clientes-medio h2 {
+  color: green;
+  font-weight: bold;
+}
+
+.text-clientes h2 {
+  text-align: center;
+}
+
+.insuma {
+  padding: 15px;
+  border-radius: 24px;
+  border: none;
+  color: white;
+  background-color: red;
+  letter-spacing: 3px;
+  font-weight: bold;
+  font-size: 15px;
+  width: 250px;
+  transform: translateX(110px);
+}
+
+.clientes-medio {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  gap: 30px;
+}
+
+.text-clientes {
+  padding: 30px;
+}
+
+.text-clientes p {
+  text-align: center;
+}

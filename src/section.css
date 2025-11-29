@@ -1,0 +1,19 @@
+.section-img {
+  border-radius: 12px;
+}
+
+.mitad-card h3 {
+  color: red;
+  font-size: 25px;
+  font-weight: bold;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.doble-mitad {
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 150px;
+  margin-top: 60px;
+}

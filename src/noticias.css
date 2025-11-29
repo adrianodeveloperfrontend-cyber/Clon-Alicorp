@@ -1,0 +1,62 @@
+.edificio-card {
+  width: 500px;
+  border-radius: 12px;
+}
+
+.title-noticia h1 {
+  font-size: 50px;
+  font-weight: bolder;
+  text-align: center;
+}
+
+.fecha-ali {
+  color: red;
+  font-weight: bold;
+}
+
+.parrafooo {
+  color: gray;
+}
+
+.cuadros-noticias {
+  display: grid;
+  justify-content: space-between;
+  gap: 90px;
+}
+
+.cuadros-noticias {
+  display: flex;
+  gap: 120px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.noticia-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 320px;
+  box-sizing: border-box;
+}
+
+.edificio-card {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.title-noticia {
+  font-size: 2rem;
+  font-weight: bolder;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.fecha-ali {
+  color: red;
+  font-weight: bold;
+}
+
+.parrafooo {
+  color: gray;
+  line-height: 1.4;
+}

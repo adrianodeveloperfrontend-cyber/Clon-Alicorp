@@ -1,0 +1,181 @@
+.carrito-container {
+  padding: 40px;
+  font-family: "Poppins", sans-serif;
+}
+
+.carrito-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.productos {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.producto-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.producto-card:hover {
+  transform: scale(1.03);
+}
+
+.producto-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background: #f8f8f8;
+}
+
+.info {
+  padding: 15px;
+}
+
+.info h4 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.info p {
+  color: #555;
+  margin: 5px 0;
+}
+
+.info button {
+  background: #ff4d4d;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.info button:hover {
+  background: #ff1f1f;
+}
+
+.resumen {
+  flex-basis: 40%;
+  background: #fff;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 100px;
+}
+
+.resumen h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.metodo-pago {
+  margin: 20px 0;
+}
+
+.metodo-pago label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.metodo-pago select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.btn-comprar {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #28a745, #20c997);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-comprar:hover {
+  background: linear-gradient(135deg, #20c997, #28a745);
+  transform: translateY(-2px);
+}
+
+.vacio {
+  text-align: center;
+  font-size: 18px;
+  color: #777;
+  margin-top: 50px;
+}
+
+.apartado-pago {
+  margin-top: 20px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.4s ease forwards;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.apartado-pago h4 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 12px;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  font-size: 15px;
+}
+
+.btn-confirmar {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: #28a745;
+  color: white;
+  font-size: 17px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn-confirmar:hover {
+  transform: scale(1.03);
+  background: #1f8c39;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

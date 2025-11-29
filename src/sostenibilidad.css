@@ -1,0 +1,55 @@
+.contenido-sostenibilidad h1 {
+  text-align: center;
+}
+
+.text-sostenibilidad {
+  background-color: #feecec;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+}
+
+.text-sostenibilidad p {
+  color: gray;
+}
+.text-sostenibilidad h2 {
+  font-size: 30px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.medio {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+
+.imagen-sostenibilidad {
+  width: 50%;
+}
+
+.imagen-sostenibilidad img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.text-sostenibilidad input[type="button"] {
+  padding: 8px 25px;
+  font-size: 14px;
+  border-radius: 20px;
+  border: 1px solid #d00;
+  color: #d00;
+  background-color: transparent;
+  cursor: pointer;
+  width: auto;
+}
+
+.medio h2 {
+  text-align: center;
+}
+
+.medio p {
+  text-align: center;
+  text-align: justify;
+}
